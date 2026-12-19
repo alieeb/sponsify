@@ -502,3 +502,47 @@ html[dir="rtl"] .pk__list li::before{transform:scaleX(-1) rotate(-45deg)}
   .pk{padding:26px 20px 24px}
   .am__range{margin-inline-start:0;width:100%}
 }
+
+/* ---------- v5 (2026-12-20): niche groups, dashboard shots, certification ---------- */
+.nich{margin-top:52px}
+.nich:first-of-type{margin-top:40px}
+.nich__h{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-bottom:10px;margin-bottom:18px;border-bottom:1px solid rgba(255,246,222,.14)}
+.nich__h h3{margin:0;font-size:clamp(19px,2.3vw,27px);line-height:1.15;color:var(--sc-ink);letter-spacing:-.01em}
+.nich__h span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--sc-ink-soft)}
+.nich .am{margin-top:0}
+.nich .am__note{margin-top:14px}
+
+.shots-h{margin-top:72px;margin-bottom:20px}
+.shots-h h3{margin:0 0 6px;font-size:clamp(19px,2.3vw,27px);color:var(--sc-ink)}
+.shots-h p{margin:0;color:var(--sc-ink-soft);font-size:15px}
+.shots{display:flex;gap:18px;overflow-x:auto;overflow-y:hidden;padding:4px 4px 16px;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.shots::-webkit-scrollbar{height:8px}
+.shots::-webkit-scrollbar-thumb{background:rgba(255,246,222,.18);border-radius:99px}
+.shot{flex:0 0 min(780px,86vw);margin:0;scroll-snap-align:center;border-radius:16px;overflow:hidden;
+  border:1px solid rgba(255,246,222,.12);background:#101216;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.shot img{display:block;width:100%;height:auto}
+
+.cert{display:flex;align-items:center;gap:20px;max-width:640px;margin:44px auto 0;padding:18px 20px;
+  border:1px solid rgba(249,200,14,.28);border-radius:16px;background:rgba(249,200,14,.05)}
+.cert img{flex:0 0 auto;width:104px;height:auto;border-radius:10px;background:#fff}
+.cert b{display:block;color:var(--sc-accent);font-size:16px;margin-bottom:4px}
+.cert span{display:block;color:var(--sc-ink-soft);font-size:14px;line-height:1.5}
+
+@media (max-width:620px){
+  .nich__h{gap:4px}
+  .nich__h span{font-size:11px}
+  .shot{flex-basis:92vw}
+  .cert{flex-direction:column;text-align:center;gap:14px}
+}
+
+/* mobile: show the money columns first, hide delivery */
+@media (max-width:620px){
+  .nich .am table{font-size:12.5px}
+  .nich .am th,.nich .am td{padding:11px 9px;white-space:nowrap}
+  .nich .am th:nth-child(4),.nich .am td:nth-child(4){display:none}
+  .nich .am td.am__acct{white-space:normal;max-width:124px;line-height:1.25}
+  .nich .am td.am__res{white-space:normal;max-width:132px;line-height:1.3}
+  .nich .am__res i{display:block;font-size:11px}
+}
