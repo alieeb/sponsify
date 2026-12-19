@@ -27,14 +27,23 @@
   try { saved = localStorage.getItem("lang") || "en"; } catch (e) {}
   setLang(saved);
 
-  // ---- contact form: opens the visitor's email app ----
+  // ---- contact form: opens WhatsApp with the details filled in ----
   var form = document.getElementById("f");
   if (form) form.addEventListener("submit", function (e) {
     e.preventDefault();
     var d = Object.fromEntries(new FormData(form));
-    var body = "Name: " + d.name + "\nBusiness: " + d.business + "\nPhone: " + d.phone + "\nService: " + d.service + "\n\n" + d.msg;
-    location.href = "mailto:aliboussella@gmail.com?subject=" + encodeURIComponent("Free audit request - " + d.business) + "&body=" + encodeURIComponent(body);
+    var msg = "Hi SPONSIFY, I'd like a free audit.\nName: " + d.name + "\nBusiness: " + d.business + "\nPhone: " + d.phone + "\nService: " + d.service + (d.msg ? "\nGoal: " + d.msg : "");
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
   });
+
+  // ---- mobile menu ----
+  var burger = document.getElementById("burger"), nav = document.getElementById("nav");
+  if (burger && nav) {
+    function menu(open) { nav.classList.toggle("is-open", open); burger.setAttribute("aria-expanded", open); }
+    burger.addEventListener("click", function () { menu(!nav.classList.contains("is-open")); });
+    nav.addEventListener("click", function (e) { if (e.target.closest("a")) menu(false); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") menu(false); });
+  }
 
   // ---- spotlight follows the pointer on cards ----
   document.addEventListener("pointermove", function (e) {
@@ -66,22 +75,6 @@
     }, { threshold: 0.5 });
     vids.forEach(function (v) { io.observe(v); });
   }
-
-  // ---- negative CTA: a playful second chance ----
-  var toast = document.getElementById("toast"), toastT;
-  function showToast(htmlStr) {
-    if (!toast) return;
-    toast.innerHTML = htmlStr; toast.classList.add("is-on");
-    clearTimeout(toastT); toastT = setTimeout(function () { toast.classList.remove("is-on"); }, 5000);
-  }
-  document.querySelectorAll(".nope").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var ar = html.lang === "ar";
-      showToast(ar
-        ? 'خطوة جريئة. منافسوك يشكرونك. <a href="' + waLink("ar") + '" target="_blank" rel="noopener">غيّرت رأيك؟ راسلنا</a>'
-        : 'Bold move. Your competitors say thanks. <a href="' + waLink("en") + '" target="_blank" rel="noopener">Changed your mind? WhatsApp us</a>');
-    });
-  });
 
   // ---- creative playground: image trail that follows the cursor or finger ----
   var trail = document.getElementById("playground");
