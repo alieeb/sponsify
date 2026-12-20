@@ -17,6 +17,7 @@
     var wa = document.querySelector(".wa-float");
     if (wa) wa.href = waLink(l);
     try { localStorage.setItem("lang", l); } catch (e) {}
+    if (window.sponsifyQuoteRender) window.sponsifyQuoteRender();
   }
   function waLink(l) {
     var msg = l === "ar" ? "مرحباً سبونسيفاي، أريد تدقيقاً مجانياً لنشاطي." : "Hi SPONSIFY, I'd like a free audit for my business.";
@@ -137,4 +138,115 @@
     lb.addEventListener("click", function (e) { if (e.target === lb || e.target.closest(".lb__x")) close(); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
   }
+  // ---- quote calculator: pick a scope, see the monthly price, send it to WhatsApp ----
+  (function () {
+    var root = document.getElementById("quote");
+    if (!root) return;
+
+    var POSTS = { 0: 0, 8: 2000, 14: 3200, 24: 5200 };
+    var ADS   = [0, 3000, 5000, 7500, 9000];        // by number of platforms
+    var REEL  = 350;                                 // each, per month
+    var ONCE  = { landing: 1200, crm: 2500, email: 900 };
+    var CRM_MONTHLY = 500;
+    var BUNDLE = 0.10;                               // posts + ads together
+    var FULL_ENGINE = 12000;
+
+    var state = { posts: 0, reels: 0, plat: [], extra: [] };
+
+    function fmt(n) { return n.toLocaleString("en-US"); }
+    function isAr() { return document.documentElement.lang === "ar"; }
+
+    function price() {
+      var monthly = (POSTS[state.posts] || 0)
+                  + (ADS[state.plat.length] || 0)
+                  + state.reels * REEL;
+      if (state.extra.indexOf("crm") > -1) monthly += CRM_MONTHLY;
+      var saved = 0;
+      if (state.posts > 0 && state.plat.length > 0) {
+        saved = Math.round(monthly * BUNDLE);
+        monthly -= saved;
+      }
+      var once = 0;
+      state.extra.forEach(function (k) { once += ONCE[k] || 0; });
+      return { monthly: monthly, once: once, saved: saved };
+    }
+
+    function lines() {
+      var ar = isAr(), out = [];
+      if (state.posts) out.push(ar ? state.posts + " منشوراً في الشهر" : state.posts + " posts a month");
+      if (state.plat.length) {
+        var NAMES = { meta: "Meta", google: "Google", tiktok: "TikTok", snapchat: "Snapchat" };
+        var names = state.plat.map(function (p) { return NAMES[p] || p; }).join(", ");
+        out.push(ar ? "إعلانات على " + names : "Ads on " + names);
+      }
+      if (state.reels) out.push(ar ? state.reels + " ريلز في الشهر" : state.reels + " reels a month");
+      state.extra.forEach(function (k) {
+        out.push(ar
+          ? { landing: "صفحة هبوط", crm: "إعداد CRM وإدارته", email: "سلسلة إيميلات" }[k]
+          : { landing: "Landing page", crm: "CRM setup and running", email: "Email flow" }[k]);
+      });
+      return out;
+    }
+
+    function render() {
+      var p = price(), ar = isAr();
+      document.getElementById("qPrice").textContent = fmt(p.monthly);
+      document.getElementById("qOnce").textContent = p.once
+        ? (ar ? "زائد " + fmt(p.once) + " ريال مرة واحدة" : "plus " + fmt(p.once) + " QAR one time")
+        : "";
+
+      var ul = document.getElementById("qList");
+      ul.innerHTML = "";
+      lines().forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+
+      var note = document.getElementById("qNote"), msg = "";
+      if (p.monthly === 0 && p.once === 0) {
+        msg = ar ? "اختر ما تحتاجه ويظهر السعر هنا." : "Pick what you need and the price appears here.";
+      } else if (p.monthly >= FULL_ENGINE) {
+        msg = ar
+          ? "عند هذا الحجم، باقة Full Engine بـ 12,000 ريال شهرياً تغطي هذا وأكثر. اسألنا عنها."
+          : "At this size, Full Engine at 12,000 QAR a month covers this and more. Ask us about it.";
+      } else if (p.saved) {
+        msg = ar
+          ? "وفّرت " + fmt(p.saved) + " ريال في الشهر لأنك جمعت المنشورات مع الإعلانات."
+          : "You saved " + fmt(p.saved) + " QAR a month by taking posts and ads together.";
+      } else if (state.plat.length) {
+        msg = ar ? "ميزانية الإعلانات غير محسوبة هنا، وتبقى في حسابك." : "Ad budget is not counted here and stays in your account.";
+      }
+      note.textContent = msg;
+
+      var body = lines().map(function (t) { return "- " + t; }).join("\n");
+      var text = ar
+        ? "مرحباً سبونسيفاي، حسبت سعري على موقعكم:\n" + body
+          + "\n\nالشهري: " + fmt(p.monthly) + " ريال"
+          + (p.once ? "\nمرة واحدة: " + fmt(p.once) + " ريال" : "")
+          + "\n\nممكن نطاق عمل مكتوب؟"
+        : "Hi SPONSIFY, I built my price on your site:\n" + body
+          + "\n\nMonthly: " + fmt(p.monthly) + " QAR"
+          + (p.once ? "\nOne time: " + fmt(p.once) + " QAR" : "")
+          + "\n\nCan you send me a written scope?";
+      document.getElementById("qSend").href =
+        "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+    }
+
+    root.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-v]");
+      if (!b) return;
+      var wrap = b.parentNode, key = wrap.getAttribute("data-q");
+      if (wrap.classList.contains("seg")) {
+        [].forEach.call(wrap.children, function (c) { c.classList.remove("on"); });
+        b.classList.add("on");
+        state[key] = parseInt(b.getAttribute("data-v"), 10);
+      } else {
+        b.classList.toggle("on");
+        var v = b.getAttribute("data-v"), i = state[key].indexOf(v);
+        if (i > -1) state[key].splice(i, 1); else state[key].push(v);
+      }
+      render();
+    });
+
+    window.sponsifyQuoteRender = render;
+    render();
+  })();
+
 })();
