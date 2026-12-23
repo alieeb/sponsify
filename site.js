@@ -56,28 +56,6 @@
     rv.forEach(function (el) { io.observe(el); });
   }
 
-  /* ---- showreel: autoplay muted in view, UNMUTE toggles sound ---- */
-  var reel = document.getElementById('reel');
-  var reelBtn = document.getElementById('reelBtn');
-  if (reel && reelBtn) {
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (es) {
-        es.forEach(function (e) {
-          if (e.isIntersecting) { reel.play().catch(function () {}); }
-          else { reel.pause(); }
-        });
-      }, { threshold: 0.3 }).observe(reel);
-    }
-    reelBtn.addEventListener('click', function () {
-      reel.muted = !reel.muted;
-      var on = !reel.muted;
-      reelBtn.dataset.en = on ? 'MUTE' : 'UNMUTE';
-      reelBtn.dataset.ar = on ? 'كتم الصوت' : 'تشغيل الصوت';
-      reelBtn.textContent = document.documentElement.lang === 'ar' ? reelBtn.dataset.ar : reelBtn.dataset.en;
-      if (on) { reel.play().catch(function () {}); }
-    });
-  }
-
   /* ---- film wall: play on hover (desktop) or tap (touch) ---- */
   document.querySelectorAll('.film').forEach(function (fig) {
     var v = fig.querySelector('video');

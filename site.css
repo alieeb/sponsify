@@ -129,17 +129,9 @@ html[lang="ar"] .sheet a{font-weight:700;letter-spacing:0}
 .hero__meta span{display:inline-flex;align-items:center;gap:7px}
 .dot{width:5px;height:5px;border-radius:50%;background:var(--y);flex:none}
 
-/* ---------- full-bleed reel ---------- */
-.reel{position:relative;margin-inline:var(--pad);border-radius:14px;overflow:hidden;background:#111}
-.reel video{width:100%;aspect-ratio:16/9;object-fit:cover}
-.reel__btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-  background:rgba(13,13,13,.78);color:#fff;font-size:12px;letter-spacing:.08em;text-transform:uppercase;
-  padding:10px 20px;border-radius:999px;transition:background .25s,color .25s}
-.reel__btn:hover{background:var(--y);color:var(--ink)}
-.reel__cap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:14px var(--pad) 0;font-size:13px;color:var(--mute)}
 
 /* ---------- marquee ---------- */
-.mq{border-block:1px solid var(--line);padding-block:17px;overflow:hidden;margin-top:clamp(60px,8vw,110px)}
+.mq{border-block:1px solid var(--line);padding-block:17px;overflow:hidden;margin-top:clamp(12px,2.2vw,30px)}
 .mq__t{display:flex;width:max-content;animation:slide 46s linear infinite}
 .mq__t ul{display:flex}
 .mq__t li{display:flex;align-items:center;gap:30px;padding-inline-end:30px;font-size:14px;text-transform:lowercase;color:var(--ink-2);white-space:nowrap}
@@ -324,8 +316,6 @@ html[lang="ar"] .q summary{font-weight:700;letter-spacing:0}
   /* logo + lang + CTA + burger does not fit 390px: the CTA pushed the burger off-screen.
      The menu sheet and the WhatsApp button both carry the same action here. */
   .bar__in > .bar__r > .btn{display:none}
-  .reel{margin-inline:12px}
-  .reel__cap{margin-inline:12px}
   .fab{padding:10px 14px;font-size:13px}
 }
 
