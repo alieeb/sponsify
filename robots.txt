@@ -25,4 +25,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://alieeb.github.io/sponsify/sitemap.xml
+Sitemap: https://sponsifyagency.com/sitemap.xml
