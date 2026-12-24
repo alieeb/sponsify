@@ -33,7 +33,7 @@ var CAL_READY = (function () {
   if (!grid) return;
 
   var WA = "97433029577";
-  var MAIL = "aliboussella2001@gmail.com";
+  var MAIL = "info@sponsifyagency.com";
   var DOHA_OFFSET = 3;                 // hours ahead of UTC, fixed
   var HOURS = [17, 18, 19, 20, 21];    // Doha, evening, because of the day job
   var WORKDAYS = [0, 1, 2, 3, 4];      // Sunday to Thursday

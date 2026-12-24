@@ -1,0 +1,238 @@
+{
+ "name": "Sponsify",
+ "alternateName": "سبونسيفاي",
+ "url": "https://sponsifyagency.com/",
+ "updated": "2026-12-24",
+ "contact": {
+  "email": "info@sponsifyagency.com",
+  "phone": "+974 3302 9577",
+  "whatsapp": "https://wa.me/97433029577",
+  "booking": "https://sponsifyagency.com/contact/"
+ },
+ "services": [
+  {
+   "id": "meta-ads-qatar",
+   "name": {
+    "en": "Meta ads",
+    "ar": "إعلانات ميتا"
+   },
+   "description": {
+    "en": "Facebook and Instagram campaigns built for messages, bookings, leads and sales.",
+    "ar": "حملات فيسبوك وانستقرام تجلب الرسائل والحجوزات والعملاء والمبيعات."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/meta-ads-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/meta-ads-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "tiktok-ads-qatar",
+   "name": {
+    "en": "TikTok ads",
+    "ar": "إعلانات تيك توك"
+   },
+   "description": {
+    "en": "Short vertical video ads, tested weekly, with tracking from day one.",
+    "ar": "إعلانات فيديو قصيرة تُختبر أسبوعياً، مع تتبع من أول يوم."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/tiktok-ads-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/tiktok-ads-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "snapchat-ads-qatar",
+   "name": {
+    "en": "Snapchat ads",
+    "ar": "إعلانات سناب شات"
+   },
+   "description": {
+    "en": "Full-screen Snap ads written for Qatari and Gulf audiences.",
+    "ar": "إعلانات سناب بملء الشاشة مكتوبة لجمهور قطر والخليج."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/snapchat-ads-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/snapchat-ads-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "google-ads-qatar",
+   "name": {
+    "en": "Google Ads",
+    "ar": "إعلانات جوجل"
+   },
+   "description": {
+    "en": "Search and YouTube campaigns for people already looking for you.",
+    "ar": "حملات البحث ويوتيوب لمن يبحث الآن عما تقدمه."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/google-ads-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/google-ads-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "video-ad-creative-doha",
+   "name": {
+    "en": "Video and ad creative",
+    "ar": "فيديو وتصاميم إعلانية"
+   },
+   "description": {
+    "en": "Reels, UGC-style videos, motion graphics and static ads.",
+    "ar": "ريلز وفيديوهات بأسلوب المستخدمين وموشن جرافيك وتصاميم ثابتة."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/video-ad-creative-doha/",
+    "ar": "https://sponsifyagency.com/ar/services/video-ad-creative-doha/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "conversion-tracking-qatar",
+   "name": {
+    "en": "Tracking setup",
+    "ar": "إعداد التتبع"
+   },
+   "description": {
+    "en": "Pixel, Conversions API, GA4 and server-side tagging, tested end to end.",
+    "ar": "البكسل وConversions API وGA4 والتتبع من الخادم، مع اختبار كامل."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/conversion-tracking-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/conversion-tracking-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "crm-whatsapp-automation-qatar",
+   "name": {
+    "en": "CRM and automation",
+    "ar": "أنظمة العملاء والأتمتة"
+   },
+   "description": {
+    "en": "GoHighLevel, WhatsApp follow-up and lead nurturing.",
+    "ar": "GoHighLevel ومتابعة واتساب والتواصل مع العملاء حتى الشراء."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/crm-whatsapp-automation-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/crm-whatsapp-automation-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  },
+  {
+   "id": "full-service-marketing-qatar",
+   "name": {
+    "en": "360 marketing retainer",
+    "ar": "تسويق متكامل 360"
+   },
+   "description": {
+    "en": "Ads, creative, tracking and follow-up run by one team.",
+    "ar": "إعلانات ومحتوى وتتبع ومتابعة مع فريق واحد."
+   },
+   "url": {
+    "en": "https://sponsifyagency.com/services/full-service-marketing-qatar/",
+    "ar": "https://sponsifyagency.com/ar/services/full-service-marketing-qatar/"
+   },
+   "areaServed": [
+    "Qatar"
+   ],
+   "languages": [
+    "ar",
+    "en",
+    "fr"
+   ],
+   "contact": {
+    "whatsapp": "https://wa.me/97433029577",
+    "email": "info@sponsifyagency.com",
+    "booking": "https://sponsifyagency.com/contact/"
+   }
+  }
+ ]
+}

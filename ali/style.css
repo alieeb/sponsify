@@ -1,3 +1,4 @@
+@font-face{font-family:"JetBrains Mono";font-weight:300 700;font-display:swap;src:url(/assets/fonts/jetbrains-300-700-latin.woff2) format("woff2")}
 /* ===========================================================
    Ali Boussella — personal booking site
    Design language read off a screen recording of the "Sentinel"
@@ -15,7 +16,7 @@
   --ink:#0E0E0E;
   --on-void:#F2F2F0;
   --mute-void:rgba(242,242,240,.63);
-  --mute-paper:#6E6E73;
+  --mute-paper:#5F5F64;
   --rule-void:rgba(242,242,240,.13);
   --rule-paper:rgba(14,14,14,.14);
   --amp:#F9C80E;           /* his, not the reference's orange */
@@ -487,3 +488,5 @@ section[id],:target{scroll-margin-top:76px}
   .js .tbl tbody tr{opacity:1;animation:none!important}
   .btn{transition:none}
 }
+
+.facts{margin:0}

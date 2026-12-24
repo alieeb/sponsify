@@ -1,50 +1,57 @@
-# SPONSIFY
+# Sponsify
 
-> SPONSIFY is a digital marketing agency based in Qatar. It designs websites, manages social media, runs paid ads on Meta, Google and TikTok, builds marketing automation and lead generation systems, and develops mobile and web apps. It works in Arabic and English.
+> Sponsify is a full-service digital marketing agency in Doha, Qatar, founded by Ali Boussella. It runs paid ads on Meta, TikTok, Snapchat and Google, produces video and ad creative, and sets up tracking and CRM automation, in Arabic, English and French. Its main market is Qatar, followed by the wider GCC.
+
+- WhatsApp: +974 3302 9577 (https://wa.me/97433029577)
+- Email: info@sponsifyagency.com
+- Book a call: https://sponsifyagency.com/contact/
+- Machine-readable services: https://sponsifyagency.com/services.json
+- Full text of the site: https://sponsifyagency.com/llms-full.txt
+
+## Company
+- [Digital Marketing Agency in Qatar](https://sponsifyagency.com/): Doha agency for Meta, TikTok, Snapchat and Google ads, video, tracking and CRM, in Arabic and English. See results from 14 ad accounts.
+- [Digital Marketing Services in Qatar](https://sponsifyagency.com/services/): Eight services from one Doha team: Meta, TikTok, Snapchat and Google ads, video, tracking, CRM and full-service marketing.
+- [About Sponsify, a Marketing Agency in Doha, Qatar](https://sponsifyagency.com/about/): Who Sponsify is: a full-service digital marketing agency in Doha, founded by Ali Boussella, working in Arabic, English and French.
+- [Contact Sponsify: Marketing Agency in Doha](https://sponsifyagency.com/contact/): Book a fifteen-minute call with Sponsify in Doha, or write on WhatsApp at +974 3302 9577. Arabic, English and French.
+- [Our Work: Ads, Video and Design in Qatar](https://sponsifyagency.com/work): Films, ad creative and design made by Sponsify for DARS, Rowwad and other brands in Qatar, in Arabic and English.
+- [Ad Results From 14 Accounts in Qatar](https://sponsifyagency.com/results/): Spend, reach and cost per result from 14 ad accounts on Meta, TikTok and Google Ads, with dashboards. The weak results are included too.
+- [Marketing Articles for Qatar Businesses](https://sponsifyagency.com/blog/): Guides from Sponsify on Meta ads costs, Ramadan planning, bilingual content and choosing an agency in Qatar.
+- [Ali Boussella](https://sponsifyagency.com/ali/): the founder's record of 14 ad accounts with spend, result and cost per result.
 
 ## Services
-- Website design: fast, mobile-first websites in Arabic and English.
-- Social media management: content, reels and community management.
-- Paid ads: Meta, Google and TikTok campaigns measured by cost per customer.
-- Marketing automation and lead generation: Google Maps lead research, email outreach and automatic follow-ups.
-- App development: custom mobile and web apps.
-- Creative production: graphic design, motion graphics and AI video.
+- [Meta Ads Agency in Qatar: Facebook & Instagram](https://sponsifyagency.com/services/meta-ads-qatar/): Sponsify runs Facebook and Instagram ads for businesses in Qatar, in Arabic and English. See real spend and cost per lead from eleven Meta accounts.
+- [TikTok Ads Agency in Doha, Qatar](https://sponsifyagency.com/services/tiktok-ads-qatar/): TikTok ads for businesses in Qatar, planned, filmed and run in Arabic and English. See results from two Doha clinic accounts, with cost per click.
+- [Snapchat Ads Agency in Qatar](https://sponsifyagency.com/services/snapchat-ads-qatar/): Sponsify plans and runs Snapchat ads for businesses in Qatar and the GCC, in Arabic and English: targeting, creative, Snap Pixel and reporting.
+- [Google Ads Agency in Doha, Qatar](https://sponsifyagency.com/services/google-ads-qatar/): Google Search and YouTube ads for businesses in Qatar, managed in Arabic and English by a Google Ads Search certified team. Book a 15-minute call.
+- [Video Ads & Creative Production in Doha](https://sponsifyagency.com/services/video-ad-creative-doha/): Ad videos, reels, motion graphics and static ads made in Doha for Instagram, TikTok and Snapchat, written in Arabic, English and French.
+- [Meta Pixel, Conversions API & GA4 Setup Qatar](https://sponsifyagency.com/services/conversion-tracking-qatar/): Meta Pixel, Conversions API, GA4 and server-side tagging set up and tested for businesses in Qatar, so you know which ad brought each customer.
+- [GoHighLevel CRM & WhatsApp Automation Qatar](https://sponsifyagency.com/services/crm-whatsapp-automation-qatar/): GoHighLevel CRM, WhatsApp follow-up and lead nurturing for businesses in Qatar. Every lead gets a reply, an owner and a next step.
+- [Full-Service Marketing Agency in Doha, Qatar](https://sponsifyagency.com/services/full-service-marketing-qatar/): One team in Doha for strategy, paid ads, creative, tracking and CRM. Monthly marketing for businesses in Qatar, in Arabic, English and French.
 
-## Clients and work
-- Kaza Store: Charcoal e-commerce store.
-- Sharmax Motors Qatar: Motorcycles, ATVs and golf carts.
-- PerfUp Qatar: Health, massage and physiotherapy.
-- Eat & Lose: Healthy food restaurant.
-- UniHealth: Supplements and sports nutrition.
-- Greece Residency Capital: Greece residency by investment.
-- Wady: B2B platform linking restaurants and distributors.
-- DARS: Education platform.
-- Rowwad: Advisory and business solutions.
-- Masar: School transport app.
-- Work for DARS: ad creatives, social posts, motion graphics and AI video. Rowwad: ad creatives and website concepts. Masar: app demo videos.
+## Articles
+- [Meta Ads Cost in Qatar: Real Numbers](https://sponsifyagency.com/blog/meta-ads-cost-qatar): What Facebook and Instagram ads cost in Qatar, with real cost per message, lead and app install read from eleven accounts we have run.
+- [Ramadan 2027 Advertising Calendar, Qatar](https://sponsifyagency.com/blog/ramadan-advertising-calendar-qatar-2027): When to plan, launch and change your ads for Ramadan 2027 in Qatar, from early January preparation to Garangao and Eid al-Fitr.
+- [Arabic and English Marketing in Qatar](https://sponsifyagency.com/blog/arabic-english-marketing-qatar): How Qatar brands can plan, write and design social media, ads and websites in Arabic and English without doubling the work or losing the message.
+- [How to Choose a Marketing Agency in Qatar](https://sponsifyagency.com/blog/choose-digital-marketing-agency-qatar): A practical checklist for Qatar business owners comparing marketing agencies: what to ask, what to check, and the red flags that cost you money.
+- [Google Maps Ranking for Qatar Businesses](https://sponsifyagency.com/blog/google-maps-ranking-qatar): A step-by-step guide to setting up and improving your Google Business Profile so customers in Doha and across Qatar find you on Google Maps.
+- [Boosting Posts vs Meta Ads in Qatar](https://sponsifyagency.com/blog/meta-ads-qatar-boosting-posts): Boosting Instagram and Facebook posts is easy, but it rarely brings customers. Here is how Qatar businesses should run Meta ads that sell.
+- [7 Website Mistakes Qatar Businesses Make](https://sponsifyagency.com/blog/website-mistakes-qatar-businesses): Slow pages, no Arabic, hidden contact details and more. The most common website mistakes we see in Qatar, and simple fixes for each.
 
-## How SPONSIFY works
-1. Audit: a free 15-minute review of the business's online presence.
-2. Strategy: goals, channels and budget.
-3. Launch: build, publish and run, with client approval on key steps.
-4. Grow: monthly reports and optimization.
-
-## Contact
-- WhatsApp / phone: +974 3302 9577 (https://wa.me/97433029577)
-- Email: aliboussella@gmail.com
-- Languages: Arabic, English
-
-## Pages
-- [Home](https://sponsifyagency.com/): services, process, FAQ and free audit form
-- [Our work and clients](https://sponsifyagency.com/work.html): graphic design, motion graphics, AI videos and app videos
-
-## Blog
-- [How to Choose the Best Digital Marketing Agency in Qatar: 10 Questions to Ask](https://sponsifyagency.com/blog/choose-digital-marketing-agency-qatar.html): A practical checklist for Qatar business owners comparing marketing agencies: what to ask, what to check, and the red flags that cost you money.
-- [Meta Ads in Qatar: Why Boosting Posts Wastes Your Budget (and What to Do Instead)](https://sponsifyagency.com/blog/meta-ads-qatar-boosting-posts.html): Boosting Instagram and Facebook posts is easy, but it rarely brings customers. Here is how Qatar businesses should run Meta ads that sell.
-- [Arabic and English Marketing in Qatar: How to Run Bilingual Content That Sells](https://sponsifyagency.com/blog/arabic-english-marketing-qatar.html): How Qatar brands can plan, write and design social media, ads and websites in Arabic and English without doubling the work or losing the message.
-- [Google Maps for Qatar Businesses: How to Get Found When People Search Near Me](https://sponsifyagency.com/blog/google-maps-ranking-qatar.html): A step-by-step guide to setting up and improving your Google Business Profile so customers in Doha and across Qatar find you on Google Maps.
-- [7 Website Mistakes That Cost Qatar Businesses Customers (and How to Fix Them)](https://sponsifyagency.com/blog/website-mistakes-qatar-businesses.html): Slow pages, no Arabic, hidden contact details and more. The most common website mistakes we see in Qatar, and simple fixes for each.
-
-## Who runs the accounts
-
-Ali Boussella, performance marketer, Doha, Qatar. Buys media on Meta, Google, TikTok and Snapchat for businesses in Qatar and the GCC. Writes ad copy natively in Gulf Arabic, English and French. Google Ads Search certified and Meta Digital Marketing Associate. Full record of 14 ad accounts with spend, delivery, result and cost per result, plus direct booking: https://sponsifyagency.com/ali/
+## العربية
+- [وكالة تسويق رقمي في قطر](https://sponsifyagency.com/ar/): وكالة في الدوحة لإعلانات ميتا وتيك توك وسناب شات وجوجل، والفيديو والتتبع ومتابعة العملاء. شاهد نتائج 14 حساباً إعلانياً.
+- [خدمات التسويق الرقمي في قطر](https://sponsifyagency.com/ar/services/): ثماني خدمات من فريق واحد في الدوحة: إعلانات ميتا وتيك توك وسناب شات وجوجل، والفيديو والتتبع ومتابعة العملاء والتسويق المتكامل.
+- [إدارة حملات ميتا في قطر: فيسبوك وانستقرام](https://sponsifyagency.com/ar/services/meta-ads-qatar/): سبونسيفاي تدير إعلانات فيسبوك وانستقرام للشركات في قطر بالعربية والإنجليزية. شاهد الإنفاق الحقيقي وتكلفة العميل في 11 حساباً.
+- [إدارة إعلانات تيك توك في قطر](https://sponsifyagency.com/ar/services/tiktok-ads-qatar/): إعلانات تيك توك للشركات في قطر، من الفكرة والفيديو إلى إدارة الحملة. شاهد نتائج حسابين لعيادتين في الدوحة مع تكلفة النقرة.
+- [إعلانات سناب شات قطر: إدارة الحملات](https://sponsifyagency.com/ar/services/snapchat-ads-qatar/): سبونسيفاي تخطط إعلانات سناب شات وتديرها للشركات في قطر والخليج: الجمهور والتصاميم وبكسل سناب والتقارير، بالعربية والإنجليزية.
+- [إدارة إعلانات جوجل في قطر](https://sponsifyagency.com/ar/services/google-ads-qatar/): إعلانات بحث جوجل ويوتيوب للشركات في قطر، بالعربية والإنجليزية، مع شهادة Google Ads Search. احجز مكالمة 15 دقيقة.
+- [تصوير إعلانات فيديو الدوحة وتصميمها](https://sponsifyagency.com/ar/services/video-ad-creative-doha/): فيديوهات إعلانية وريلز وموشن جرافيك وتصاميم لانستقرام وتيك توك وسناب شات، من الدوحة، بالعربية والإنجليزية والفرنسية.
+- [تركيب بكسل ميتا وGA4 في قطر](https://sponsifyagency.com/ar/services/conversion-tracking-qatar/): تركيب واختبار بكسل ميتا وConversions API وGA4 والتتبع من الخادم للشركات في قطر، لتعرف أي إعلان جلب كل عميل.
+- [أتمتة واتساب ونظام CRM في قطر](https://sponsifyagency.com/ar/services/crm-whatsapp-automation-qatar/): نظام GoHighLevel ومتابعة واتساب آلية للشركات في قطر. لكل عميل رد سريع ومسؤول وخطوة تالية.
+- [شركة تسويق في قطر: خدمة متكاملة 360](https://sponsifyagency.com/ar/services/full-service-marketing-qatar/): فريق واحد في الدوحة للخطة والإعلانات والمحتوى والتتبع ومتابعة العملاء. تسويق شهري للشركات في قطر بالعربية والإنجليزية.
+- [من نحن: وكالة سبونسيفاي للتسويق في الدوحة](https://sponsifyagency.com/ar/about/): تعرّف على سبونسيفاي: وكالة تسويق رقمي متكاملة في الدوحة، تعمل بالعربية والإنجليزية والفرنسية لشركات قطر والخليج.
+- [تواصل مع سبونسيفاي: وكالة تسويق في الدوحة](https://sponsifyagency.com/ar/contact/): احجز مكالمة من خمس عشرة دقيقة مع سبونسيفاي في الدوحة أو راسلنا على واتساب، بالعربية أو الإنجليزية أو الفرنسية.
+- [أعمالنا: إعلانات وفيديو وتصميم في قطر](https://sponsifyagency.com/ar/work): أفلام وتصاميم إعلانية من سبونسيفاي لدرس ورواد وعلامات أخرى في قطر، بالعربية والإنجليزية.
+- [نتائج إعلانات من 14 حساباً في قطر](https://sponsifyagency.com/ar/results/): الإنفاق والوصول وتكلفة النتيجة من 14 حساباً إعلانياً على ميتا وتيك توك وإعلانات جوجل، مع لوحات الحسابات والنتائج الضعيفة أيضاً.
+- [مقالات تسويق للشركات في قطر](https://sponsifyagency.com/ar/blog/): مقالات من سبونسيفاي عن تكلفة إعلانات ميتا والتخطيط لرمضان والتسويق للشركات في قطر.
+- [تكلفة إعلانات انستقرام في قطر: أرقام حقيقية](https://sponsifyagency.com/ar/blog/meta-ads-cost-qatar): تكلفة إعلانات فيسبوك وانستقرام في قطر، مع تكلفة الرسالة والعميل وتحميل التطبيق كما ظهرت في أحد عشر حساباً أدرناها.
+- [تقويم إعلانات رمضان 2027 في قطر](https://sponsifyagency.com/ar/blog/ramadan-advertising-calendar-qatar-2027): متى تخطط لإعلانات رمضان 2027 في قطر وتطلقها وتغيّرها، من التحضير في يناير إلى القرنقعوه وعيد الفطر.

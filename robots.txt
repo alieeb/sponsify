@@ -1,28 +1,33 @@
-# SPONSIFY: open to search engines and AI assistants
-User-agent: *
-Allow: /
+# Sponsify. Public pages are open to search engines and AI assistants.
+# The two blocked folders are client demos.
 
+User-agent: *
+Disallow: /fenyal-site/
+Disallow: /concepts/
+
+# 1. SEARCH AND USER-FETCH crawlers. These let the site appear and be cited in answers. Keep them allowed.
 User-agent: Googlebot
-Allow: /
 User-agent: Bingbot
-Allow: /
-User-agent: GPTBot
-Allow: /
 User-agent: OAI-SearchBot
-Allow: /
 User-agent: ChatGPT-User
-Allow: /
-User-agent: ClaudeBot
-Allow: /
-User-agent: Claude-User
-Allow: /
 User-agent: Claude-SearchBot
-Allow: /
+User-agent: Claude-User
 User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
 Allow: /
+Disallow: /fenyal-site/
+Disallow: /concepts/
+
+# 2. TRAINING crawlers. To opt out of AI training later, replace "Allow: /" below with "Disallow: /".
+# meta-externalagent is used for both training and indexing. Google-Extended does not affect Google Search.
+User-agent: GPTBot
+User-agent: ClaudeBot
 User-agent: Google-Extended
-Allow: /
 User-agent: Applebot-Extended
+User-agent: meta-externalagent
 Allow: /
+Disallow: /fenyal-site/
+Disallow: /concepts/
 
 Sitemap: https://sponsifyagency.com/sitemap.xml
